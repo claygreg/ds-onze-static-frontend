@@ -114,6 +114,7 @@ body {
   color: var(--color-text);
   background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
+  text-align: left;
 }
 img, video, svg { display: block; max-width: 100%; }
 input, button, textarea, select { font: inherit; }
